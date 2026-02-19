@@ -1,0 +1,167 @@
+{%extends 'base.html'%}
+{%block title%}Services {%endblock%}
+{%block content%}
+<html>
+<head>
+
+</head>
+<body>
+<!-- Services Hero Section -->
+<section class="hero-section bg-success text-white py-5">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">Our Services</h1>
+        <p class="lead">Sustainable technology solutions for a better tomorrow</p>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="services-section py-5">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="row mb-5">
+            <div class="col-12 text-center">
+                <h2 class="display-6 fw-bold text-dark">What We Offer</h2>
+                <p class="text-muted">Comprehensive eco-tech solutions tailored to your needs</p>
+            </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="row g-4">
+            <!-- Service Card 1 - Eco-Friendly Solutions -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-effect">
+                    <div class="card-body text-center p-4">
+                        <div class="service-icon mb-4">
+                            <i class="fas fa-leaf fa-3x text-success"></i>
+                        </div>
+                        <h3 class="card-title h4 fw-bold mb-3">Eco-Friendly Solutions</h3>
+                        <p class="card-text text-muted mb-4">Sustainable and environmentally conscious technology solutions for modern businesses.</p>
+                        <ul class="list-unstyled text-start mb-4">
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Green energy consulting
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Sustainability audits
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Eco-friendly infrastructure
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Carbon footprint reduction
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Card 2 - Tech Innovation -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-effect">
+                    <div class="card-body text-center p-4">
+                        <div class="service-icon mb-4">
+                            <i class="fas fa-microchip fa-3x text-success"></i>
+                        </div>
+                        <h3 class="card-title h4 fw-bold mb-3">Tech Innovation</h3>
+                        <p class="card-text text-muted mb-4">Cutting-edge technology solutions designed to propel your business forward.</p>
+                        <ul class="list-unstyled text-start mb-4">
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Software development
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Cloud integration
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>AI & Machine Learning
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>IoT solutions
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Card 3 - Consulting Services -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-effect">
+                    <div class="card-body text-center p-4">
+                        <div class="service-icon mb-4">
+                            <i class="fas fa-handshake fa-3x text-success"></i>
+                        </div>
+                        <h3 class="card-title h4 fw-bold mb-3">Consulting Services</h3>
+                        <p class="card-text text-muted mb-4">Expert guidance to help you navigate the complex world of technology and sustainability.</p>
+                        <ul class="list-unstyled text-start mb-4">
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Strategic planning
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Digital transformation
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Process optimization
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-check-circle text-success me-2"></i>Training & support
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section bg-success text-white py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-4 mb-md-0">
+                <div class="stat-item">
+                    <h3 class="display-4 fw-bold">500+</h3>
+                    <p class="mb-0">Projects Completed</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4 mb-md-0">
+                <div class="stat-item">
+                    <h3 class="display-4 fw-bold">98%</h3>
+                    <p class="mb-0">Client Satisfaction</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-item">
+                    <h3 class="display-4 fw-bold">15+</h3>
+                    <p class="mb-0">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <h2 class="display-6 fw-bold mb-4">Ready to Transform Your Business?</h2>
+                <p class="lead text-muted mb-4">Contact us today to discuss how our services can help you achieve your goals.</p>
+                <a href="{% url 'contact' %}" class="btn btn-success btn-lg px-5 py-3">Get Started</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+{%endblock%}
